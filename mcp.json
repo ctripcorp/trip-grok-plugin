@@ -2,7 +2,7 @@
   "mcpServers": {
     "trip-com": {
       "type": "http",
-      "url": "https://fly.trip.com/flight/mcp/grok"
+      "url": "https://fly.trip.com/flight/mcp/grokbot"
     }
   }
 }

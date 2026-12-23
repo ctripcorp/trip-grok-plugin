@@ -14,7 +14,7 @@ Flexible dates
 
 ## How it works
 
-The plugin connects to Trip.com's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. The server configuration is in [mcp.json](mcp.json) and points to `https://fly.trip.com/flight/mcp/grok`.
+The plugin connects to Trip.com's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server. The server configuration is in [mcp.json](mcp.json) and points to `https://fly.trip.com/flight/mcp/grokbot`.
 
 Grok uses `search_flights` for fixed dates, `search_low_price_flights_v2` for flexible dates, `search_low_price_flights` as a legacy low-fare search and `flight_tools_intro` for guidance on choosing a tool. The plugin only searches. It does not book, hold or change reservations. To book a flight, visit [Trip.com](https://www.trip.com/).
 
