@@ -1,0 +1,27 @@
+.cursor-plugin/plugin.json
+  s_13b62893e18d11::t_a040126a180273 1-29
+CHANGELOG.md
+  s_13b62893e18d11::t_25abd0bbe0e917 1-9
+LICENSE
+  s_13b62893e18d11::t_e09e4e1488b7ad 1-21
+README.md
+  s_13b62893e18d11::t_c74e31974f4adc 1-27
+mcp.json
+  s_13b62893e18d11::t_4651958e5a3dbd 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "4e0385581e5e8b4996516efdc72aa250a7c41b89",
+  "prompts": {},
+  "sessions": {
+    "s_13b62893e18d11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a18d-e089-7d00-be16-c5ad58a9b50d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "keyuxu01 <47955173+keyuxu01@users.noreply.github.com>"
+    }
+  }
+}
