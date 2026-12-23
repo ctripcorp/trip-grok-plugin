@@ -1,0 +1,21 @@
+README.md
+  s_13b62893e18d11::t_3fec41726f9906 17
+mcp.json
+  s_13b62893e18d11::t_3fec41726f9906 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "fe75fe5cc784092a6b59fd576f731e42deee6fec",
+  "prompts": {},
+  "sessions": {
+    "s_13b62893e18d11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a18d-e089-7d00-be16-c5ad58a9b50d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "keyuxu01 <47955173+keyuxu01@users.noreply.github.com>"
+    }
+  }
+}
